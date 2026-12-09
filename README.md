@@ -10,7 +10,9 @@ CI runs lint, tests and the frontend build on every push.
 
 ![App screenshot](docs/screenshot.png)
 
-**App walkthrough:** [Watch the 46s overview video](docs/app-overview.mp4) — the decision-time idea, how the data flows, and a tour of the Home, Forecast and Accuracy pages.
+![App walkthrough: the decision-time idea, data flow, and a tour of the Home, Forecast and Accuracy pages](docs/app-overview.gif)
+
+*Plays automatically above (46s, loops). [Higher-quality MP4](docs/app-overview.mp4).*
 
 ## Repo structure
 
