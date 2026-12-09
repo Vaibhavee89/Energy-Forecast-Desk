@@ -10,7 +10,7 @@ CI runs lint, tests and the frontend build on every push.
 
 ![App screenshot](docs/screenshot.png)
 
-**Latest change:** [Watch the PR #1 explainer (terser 5.51.2 → 5.51.4, 13s)](docs/pr1-terser-bump.mp4)
+**App walkthrough:** [Watch the 46s overview video](docs/app-overview.mp4) — the decision-time idea, how the data flows, and a tour of the Home, Forecast and Accuracy pages.
 
 ## Repo structure
 
