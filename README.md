@@ -10,6 +10,8 @@ CI runs lint, tests and the frontend build on every push.
 
 ![App screenshot](docs/screenshot.png)
 
+**Latest change:** [Watch the PR #1 explainer (terser 5.51.2 → 5.51.4, 13s)](docs/pr1-terser-bump.mp4)
+
 ## Repo structure
 
 ```
